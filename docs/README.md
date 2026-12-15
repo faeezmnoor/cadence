@@ -1,7 +1,8 @@
 <!-- layer: knowledge · status: living · verified: 2026-11-11 · budget: 100 lines -->
 # Documents — Cadence
 
-Standard: house-standard 1.6.1 · Tier: standard · UI: yes · DB: yes · Visibility: public · Lint: `bun .standard/standard-check.mjs .`
+Harness: mandate 0.2.0 · Profile: standard · UI: yes · DB: yes · Visibility: public · Lint: `bun .mandate/mandate-check.mjs .`
+Visibility is the declared setting the lint applies (rules S1, H4 and H6), not a reading of the hosting site; making the repository public is the owner's decision.
 
 audit: last 2026-11-11 · next 2027-05-11
 
@@ -21,6 +22,7 @@ audit: last 2026-11-11 · next 2027-05-11
 | UI copy: voice, vocabulary, banned words, honesty rules | apps/web/COPY_GUIDE.md |
 | Lessons | docs/lessons.md |
 | How work runs here | docs/workflow.md |
+| Mandate's rules in one page, the lint and the gate script (copied, never edited) | `.mandate/RULES.md`; `.mandate/` |
 | Operations (deploy, smoke, bot, migrations, credits, flags, Stripe) | docs/runbooks/ |
 | Open work | docs/slices/ |
 | Records, not reading | docs/records/ (index: docs/records/index.md), docs/_archive/ (index: docs/_archive/index.md) |

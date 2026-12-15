@@ -9,5 +9,5 @@
 - Browser checks of a preview deployment: the `deliver` skill with the `qa` role (it owns the VERIFY gate).
 
 ## Notes
-- Shared roles (planner, builder, reviewer, challenger, qa, designer, debugger, bookkeeper, search) come from the house-standard plugin; this repo keeps only the two specialists in .claude/agents/.
+- Shared roles (planner, builder, reviewer, challenger, qa, designer, debugger, bookkeeper, search) come from the Mandate plugin; this repo keeps only the two specialists in .claude/agents/.
 - `.claude/rules/web-app.md` and the eight subsystem rule files load only when a matching file under apps/web/ is read.

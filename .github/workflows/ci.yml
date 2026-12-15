@@ -36,8 +36,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0  # the lint checks STATE.md\'s verified commit against history (T2)
+          fetch-depth: 0  # the lint checks STATE.md\'s verified commit against history (rule ST2)
 
       - uses: oven-sh/setup-bun@v2
 
-      - run: bun .standard/standard-check.mjs .
+      - run: bun .mandate/mandate-check.mjs .

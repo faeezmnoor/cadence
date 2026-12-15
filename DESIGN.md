@@ -50,13 +50,13 @@ components:
 ## Overview
 A calm, editorial research product: plain slate surfaces, one terracotta brand accent, and serif headlines on marketing pages to signal "a senior researcher's publication" rather than "an app". The memorable thing is the brief itself, a well-set research note. It must never look like a crypto dashboard, a chat toy or a "Telegram bot" landing page (decision 0001).
 
-Phase one (2026-10-06): the frontmatter mirrors the tokens in the code; nothing was redesigned. The token-to-source table is in docs/slices/001-adopt-standard/notes.md (T014). Generation of the code's token files from this frontmatter is a later step.
+Phase one (2026-10-06): the frontmatter mirrors the tokens in the code; nothing was redesigned. The token-to-source table is in docs/records/slices/001-adopt-standard/notes.md (T014). Generation of the code's token files from this frontmatter is a later step.
 
 ## Colors
 - Light theme tokens are in the frontmatter (apps/web/app/globals.css `:root`). The dark theme (`.dark`, lines 42–65) mirrors them: background and card `hsl(222.2 84% 4.9%)`, foreground `hsl(210 40% 98%)`, brand `hsl(14 72% 44%)`, success `hsl(158 55% 48%)`, warning `hsl(38 92% 55%)` with dark text.
 - `brand` was darkened from 55% to 45% lightness so white text on it clears WCAG AA (about 5:1); it serves as the solid primary action and as a tint (`bg-brand/10`).
 - `success` and `warning` are semantic per-theme tokens tuned to read as AA text on each background; `destructive` is the danger token. Callers use the tokens, not raw green, emerald or amber classes.
-- Debt: the light `background` and `card` are pure white, which the house standard forbids for surfaces; change only by a decision.
+- Debt: the light `background` and `card` are pure white, which Mandate's default design bar forbids for surfaces; change only by a decision.
 
 ## Typography
 - Body: the system sans stack (`font-sans`, Tailwind default); no web font is loaded.
