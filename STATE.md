@@ -1,6 +1,6 @@
 # STATE — Cadence
 <!-- layer: state · status: living · budget: 80 lines -->
-verified: 2026-11-20 at d0e4abd by the orchestrator: PR #60 merged (checks pass on its head), gh deployments (latest Production 845011a, 2026-11-17, success; none recorded for d0e4abd, a documents-only commit), curl of / and /pricing (200), the 1.7.0 documentation lint (0 FAIL)
+verified: 2026-12-15 at e5aacd55f by pnpm typecheck, pnpm lint and pnpm test exit 0 and the Mandate 0.2.0 lint at 0 FAIL, on the pull request that moved this repository to Mandate 0.2.0
 
 ## Now
 - Production (Vercel): latest recorded deployment is main 845011a (2026-11-17, success; / and /pricing answer 200 on 2026-11-20); the product code is that of 39a29c1. Chat configuration, Telegram linking and delivery, feedback and weekly distillation, the credit ledger with admin grants and refunds.

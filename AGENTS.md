@@ -1,5 +1,5 @@
 # AGENTS.md — Cadence
-<!-- standard: 1.7.0 · tier: standard · ui: yes · db: yes · verified: 2026-11-11 -->
+<!-- mandate: 0.2.0 · profile: standard · ui: yes · db: yes · verified: 2026-11-11 -->
 <!-- Budget 150 lines. Eight numbered sections plus this header line, this order. Concrete commands and paths; no tool-specific features (those go in CLAUDE.md or .claude/rules/). -->
 
 ## 1. What this is
@@ -13,7 +13,7 @@ What is live, next and blocked today: STATE.md.
 - Install: `pnpm install` · Dev: `pnpm dev` · Test: `pnpm test` · Typecheck: `pnpm typecheck` · Lint: `pnpm lint` · Build: `pnpm build` (needs apps/web/.env.local)
 - One test file: `cd apps/web && npx vitest run test/<name>.test.ts`
 - Migrations: `pnpm db:generate`, then a new runner `node apps/web/server/db/apply-NNNN.mjs` (docs/runbooks/apply-migration.md)
-- Documentation lint: `bun .standard/standard-check.mjs .`
+- Documentation lint: `bun .mandate/mandate-check.mjs .`
 - Full verification (the gate for "done"): `pnpm typecheck && pnpm lint && pnpm test`
 
 ## 3. Read first, in this order (nothing else unless a brief cites it)
@@ -64,7 +64,8 @@ What is live, next and blocked today: STATE.md.
 - If `pnpm test` hangs locally, diagnose with `cd apps/web && npx vitest run` (lesson L-12)
 
 ## 7. How work is done here
-- Tier: standard. Workflow declaration: docs/workflow.md.
+- Profile: standard. Workflow declaration: docs/workflow.md.
+- Mandate's rules in one page: `.mandate/RULES.md`, of the same version as the lint. Read it before your first piece of work unless Mandate's plugin is loaded in your tool.
 - Work is a slice in docs/slices/<id>-<slug>/ with a brief; Linear team CAD mirrors it; the repo wins on conflict.
 - Branch from `main`. Merge only through a pull request whose CI jobs `check` and `standard-check` passed on that exact commit.
 - Done means: the full verification command exits 0 at the final commit, and STATE.md is updated.
@@ -78,5 +79,5 @@ What is live, next and blocked today: STATE.md.
 - `docs/` — documents; the map is docs/README.md
 - `scripts/linear-status.sh` — sets a Linear issue state from the shell
 - `cadence/blueprint/` — one sample brief kept from the old planning workspace
-- `.standard/` — vendored documentation lint · `.claude/` — Claude Code settings, scoped rules, two specialists, one skill
+- `.mandate/` — Mandate's vendored lint, gate script and rules page · `.claude/` — Claude Code settings, scoped rules, two specialists, one skill
 - `.github/workflows/` — `ci.yml` (jobs `check` and `standard-check`), `db-backup.yml` (nightly database dump)

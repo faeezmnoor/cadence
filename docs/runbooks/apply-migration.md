@@ -30,7 +30,7 @@ A slice changed apps/web/server/db/schema.ts or needs new SQL (constraints, row-
 ```
 cd apps/web && node --env-file=.env.local server/db/apply-NNNN.mjs
 ```
-Expected: a second run prints the same `OK` line (idempotent) and exits 0. Then regenerate the schema document: `bun run "$STANDARD_DIR/scripts/gen-schema.ts" .` from the repo root.
+Expected: a second run prints the same `OK` line (idempotent) and exits 0. Then regenerate the schema document: `bun ../mandate/scripts/gen-schema.ts .` from the repo root, with Mandate's repository cloned beside this one.
 
 ## Rollback
 **Irreversible** once applied: write a new forward-fix migration and runner (`apply-NNNN+1.mjs`) that restores the wanted state; restore from the nightly dump only for data loss.
