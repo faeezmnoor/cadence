@@ -1,7 +1,12 @@
 # Changelog
-<!-- layer: records · status: record · verified: 2026-11-17 -->
+<!-- layer: records · status: record · verified: 2026-12-15 -->
 
 All notable user-visible changes to Cadence are recorded here. Format: [Keep a Changelog 2.0.0](https://keepachangelog.com/en/2.0.0/); commits follow [Conventional Commits](https://www.conventionalcommits.org/). Pre-GA this is a single root changelog; switch to [changesets](https://github.com/changesets/changesets) if a package is ever published. The bookkeeper adds one dated entry per merged slice at CLOSE, newest first.
+
+## 2026-12-15 — documentation rules moved to Mandate 0.2.0 (PR #62)
+
+### Changed
+- The documentation rules and their lint are Mandate 0.2.0: `.mandate/` replaces `.standard/`, and AGENTS.md, CLAUDE.md, docs/workflow.md and the CI lint job name the new paths. Nothing in the app changes.
 
 ## 2026-11-17 — request guards for the Zod advisory (PR #58)
 
