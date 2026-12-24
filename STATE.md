@@ -17,7 +17,7 @@ verified: 2026-12-15 at 6ae1edef1 by pnpm typecheck, pnpm lint and pnpm test exi
 4. CAD-70 to CAD-72 — config-agent tasks, Urgent (waits on: triage)
 
 ## Blocked
-- Nightly database backup: failed on 2026-11-08, 2026-11-10 and 2026-11-11 runs (gh run list); Actions secret `DATABASE_URL` unset (OQ-02).
+- Nightly database backup: paused since 2026-12-24 ("DB backup" disabled in GitHub Actions, no code changed). Every scheduled run failed because the Actions secret `DATABASE_URL` is unset (OQ-02); no backup is taken while paused. Turn it back on once the secret exists: `gh workflow enable "DB backup" --repo faeezmnoor/cadence`, then run it once and confirm it is green (OQ-02).
 - Telegram webhook secret: exposed in git history until rotated (OQ-01).
 - Checkout: Stripe Malaysian KYC (OQ-07). Advanced: lead +0.26 against the 0.5 gate, needs owner ratings (OQ-06).
 - Reported: code and tests carry the owner's contact values; documents are redacted, code is not (OQ-10).
